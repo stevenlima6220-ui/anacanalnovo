@@ -12,7 +12,7 @@
     },
     {
       "source": "/:codigo((?!next|api|favicon|robots|sitemap)[A-Za-z0-9-]{1,64})",
-      "destination": "t.me/aninhaasenna_bot?start=:codigo",
+      "destination": "https://t.me/aninhaasenna_bot?start=:codigo",
       "permanent": false
     }
   ]
